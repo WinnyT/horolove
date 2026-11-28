@@ -8,6 +8,8 @@ Instead of giving you a generic horoscope based only on your Sun sign, I wanted 
 
 <img width="799" height="479" alt="image" src="https://github.com/user-attachments/assets/0bd895b3-866a-44f6-8bf5-6d66f34c6865" />
 
+### Try it [here!](https://celestial-letter.winnytran.hackclub.app/)
+
 
 ## What does it do?
 
